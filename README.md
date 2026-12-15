@@ -8,7 +8,7 @@
 <!--  ===== SYSTEM PROFILE ===== -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1200&pause=400&color=00FF41&background=00000000&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=160&lines=NAME+........+Arkadz+Minkevich;LOCATION+....+Minsk%2C+Belarus;ROLE+........+DevOps+%2F+Platform+Engineer;FOCUS+.......+IaC+·+Automation+·+Reliability;SITE+........+chibixar.com;STATUS+......+●+ONLINE)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1200&pause=400&color=00FF41&background=00000000&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=160&lines=NAME+........+;LOCATION+....+Minsk%2C+Belarus;ROLE+........+DevOps+%2F+Platform+Engineer;FOCUS+.......+IaC+·+Automation+·+Reliability;SITE+........+chibixar.com;STATUS+......+●+ONLINE)](https://git.io/typing-svg)
 
 </div>
 
